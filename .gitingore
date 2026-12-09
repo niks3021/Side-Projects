@@ -1,10 +1,10 @@
-#ignore executables
-*.exe
-*.out
-*.app
-*.bin
-#ignore objects
-*.objects
-*.obj
-#ignore text file
-*.text
+#ignore everything
+*
+
+!*/
+
+!.gitignore
+!*.c
+!*.cpp
+!*.h
+!*.py
