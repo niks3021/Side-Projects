@@ -1,8 +1,10 @@
-#ignore everything
+# Ignore everything
 *
 
+# Allow Git to traverse into subdirectories
 !*/
 
+# Un-ignore specific files
 !.gitignore
 !*.c
 !*.cpp
