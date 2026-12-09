@@ -7,7 +7,11 @@
 
 std::string getCurrentTimestamp()
 {
-    auto now = std::chrono::zoned_time{std::chrono::current_zone(), std::chrono::system_clock::now()};
+    auto now = std::chrono::zoned_time{
+    std::chrono::current_zone(),
+    std::chrono::floor<std::chrono::seconds>(std::chrono::system_clock::now())
+    };
+
     return std::format("{:%Y-%m-%d %H:%M:%S}", now);
 }
 
@@ -102,6 +106,10 @@ int main()
         {
             std::cin >> input;
             newLog.source(input);
+        }
+                else if (cmd == "clear")
+        {
+            newLog.clearLogs();
         }
         else if (cmd == "quit")
         {
